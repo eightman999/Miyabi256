@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # Miyabi256 (みやび二五六)
 
 Miyabi256 は、バイナリデータをひらがな、カタカナ、および一部の漢字を含む256種類の日本語文字を使用してエンコード/デコードするPythonライブラリです。従来のBase64と同様に、画像やその他のバイナリデータを日本の美しい文字の羅列で表現できます。
@@ -45,3 +47,7 @@ print(f"元のテキスト: {text_string}")
 print(f"エンコードされたテキスト: {encoded_text}")
 print(f"デコードされたテキスト: {decoded_text}")
 ```
+
+---
+
+**Sponsor:** If this project is useful to you, consider [sponsoring @eightman999](https://github.com/sponsors/eightman999).
